@@ -1,0 +1,16 @@
+C:\Users\gmocz\Documents\GitHub\Stolowka-Studencka\docs\StolowkaStudencka\bin\Debug\net10.0\StolowkaStudencka.exe
+C:\Users\gmocz\Documents\GitHub\Stolowka-Studencka\docs\StolowkaStudencka\bin\Debug\net10.0\StolowkaStudencka.deps.json
+C:\Users\gmocz\Documents\GitHub\Stolowka-Studencka\docs\StolowkaStudencka\bin\Debug\net10.0\StolowkaStudencka.runtimeconfig.json
+C:\Users\gmocz\Documents\GitHub\Stolowka-Studencka\docs\StolowkaStudencka\bin\Debug\net10.0\StolowkaStudencka.dll
+C:\Users\gmocz\Documents\GitHub\Stolowka-Studencka\docs\StolowkaStudencka\bin\Debug\net10.0\StolowkaStudencka.pdb
+C:\Users\gmocz\Documents\GitHub\Stolowka-Studencka\docs\StolowkaStudencka\obj\Debug\net10.0\StolowkaStudencka.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gmocz\Documents\GitHub\Stolowka-Studencka\docs\StolowkaStudencka\obj\Debug\net10.0\StolowkaStudencka.AssemblyInfoInputs.cache
+C:\Users\gmocz\Documents\GitHub\Stolowka-Studencka\docs\StolowkaStudencka\obj\Debug\net10.0\StolowkaStudencka.AssemblyInfo.cs
+C:\Users\gmocz\Documents\GitHub\Stolowka-Studencka\docs\StolowkaStudencka\obj\Debug\net10.0\StolowkaStudencka.csproj.CoreCompileInputs.cache
+C:\Users\gmocz\Documents\GitHub\Stolowka-Studencka\docs\StolowkaStudencka\obj\Debug\net10.0\StolowkaStudencka.sourcelink.json
+C:\Users\gmocz\Documents\GitHub\Stolowka-Studencka\docs\StolowkaStudencka\obj\Debug\net10.0\StolowkaStudencka.dll
+C:\Users\gmocz\Documents\GitHub\Stolowka-Studencka\docs\StolowkaStudencka\obj\Debug\net10.0\refint\StolowkaStudencka.dll
+C:\Users\gmocz\Documents\GitHub\Stolowka-Studencka\docs\StolowkaStudencka\obj\Debug\net10.0\StolowkaStudencka.pdb
+C:\Users\gmocz\Documents\GitHub\Stolowka-Studencka\docs\StolowkaStudencka\obj\Debug\net10.0\StolowkaStudencka.genruntimeconfig.cache
+C:\Users\gmocz\Documents\GitHub\Stolowka-Studencka\docs\StolowkaStudencka\obj\Debug\net10.0\ref\StolowkaStudencka.dll
+C:\Users\gmocz\Documents\GitHub\Stolowka-Studencka\docs\StolowkaStudencka\obj\Debug\net10.0\Stolowka.19AC69D8.Up2Date
