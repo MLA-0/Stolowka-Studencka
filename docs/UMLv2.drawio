@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Strona-1" id="_f_Dkr9YGIRPLDnLF-Mq">
-    <mxGraphModel dx="4285" dy="3524" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1704" dy="2105" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="light-dark(#ffffff, #121212)" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -17,6 +17,11 @@
         <UserObject label="Pracownik stołówki" plantUmlId="lane_212" plantUmlBaseStyle="swimlane;collapsible=0;startSize=30;fillColor=none;swimlaneFillColor=none;strokeColor=#181818;strokeWidth=1.5;fontColor=#000000;fontSize=13;fontStyle=0;html=1;shadow=0;fontFamily=Arial;" plantUmlBaseValue="Pracownik stołówki" id="UiPhiFPgvjUD_hqrsICx-3">
           <mxCell parent="UiPhiFPgvjUD_hqrsICx-1" style="swimlane;collapsible=0;startSize=30;fillColor=none;swimlaneFillColor=none;strokeColor=#181818;strokeWidth=1.5;fontColor=#000000;fontSize=13;fontStyle=0;html=1;shadow=0;fontFamily=Arial;" vertex="1">
             <mxGeometry height="3020" width="286" x="546" y="-6" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" plantUmlId="start_0" plantUmlBaseStyle="ellipse;fillColor=#2E7D32;strokeColor=#222222;shadow=0;fontSize=13;fontFamily=Arial;" plantUmlBaseValue="" id="UiPhiFPgvjUD_hqrsICx-7">
+          <mxCell parent="UiPhiFPgvjUD_hqrsICx-3" style="ellipse;fillColor=#2E7D32;strokeColor=#222222;shadow=0;fontSize=13;fontFamily=Arial;" vertex="1">
+            <mxGeometry height="20" width="20" x="138" y="76" as="geometry" />
           </mxCell>
         </UserObject>
         <UserObject label="Klient" plantUmlId="lane_213" plantUmlBaseStyle="swimlane;collapsible=0;startSize=30;fillColor=none;swimlaneFillColor=none;strokeColor=#181818;strokeWidth=1.5;fontColor=#000000;fontSize=13;fontStyle=0;html=1;shadow=0;fontFamily=Arial;" plantUmlBaseValue="Klient" id="UiPhiFPgvjUD_hqrsICx-4">
@@ -80,46 +85,13 @@
             <mxGeometry height="35" width="236" x="5" y="1156" as="geometry" />
           </mxCell>
         </UserObject>
-        <UserObject label="" plantUmlId="start_0" plantUmlBaseStyle="ellipse;fillColor=#2E7D32;strokeColor=#222222;shadow=0;fontSize=13;fontFamily=Arial;" plantUmlBaseValue="" id="UiPhiFPgvjUD_hqrsICx-7">
-          <mxCell parent="UiPhiFPgvjUD_hqrsICx-1" style="ellipse;fillColor=#2E7D32;strokeColor=#222222;shadow=0;fontSize=13;fontFamily=Arial;" vertex="1">
-            <mxGeometry height="20" width="20" x="153.5" y="24" as="geometry" />
-          </mxCell>
-        </UserObject>
-        <UserObject label="" plantUmlId="e_1" plantUmlBaseStyle="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="" id="UiPhiFPgvjUD_hqrsICx-8">
-          <mxCell edge="1" parent="UiPhiFPgvjUD_hqrsICx-1" source="UiPhiFPgvjUD_hqrsICx-7" style="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="UiPhiFPgvjUD_hqrsICx-9">
-            <mxGeometry relative="1" as="geometry">
-              <mxPoint x="163.5" y="44" as="sourcePoint" />
-              <mxPoint x="163.5" y="75" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="Dodanie lub aktualizacja menu" plantUmlId="action_2" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=0.5;whiteSpace=wrap;fontSize=13;align=left;spacingLeft=8;shadow=0;fontColor=#000000;fontFamily=Arial;" plantUmlBaseValue="Dodanie lub aktualizacja menu" id="UiPhiFPgvjUD_hqrsICx-9">
-          <mxCell parent="UiPhiFPgvjUD_hqrsICx-1" style="rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=0.5;whiteSpace=wrap;fontSize=13;align=left;spacingLeft=8;shadow=0;fontColor=#000000;fontFamily=Arial;" vertex="1">
-            <mxGeometry height="35" width="215" x="56" y="75" as="geometry" />
-          </mxCell>
-        </UserObject>
-        <UserObject label="" plantUmlId="noteptr_4" plantUmlBaseStyle="triangle;direction=west;fillColor=#FEFFDD;strokeColor=#181818;strokeWidth=0.5;shadow=0;fontSize=13;fontFamily=Arial;" plantUmlBaseValue="" id="UiPhiFPgvjUD_hqrsICx-10">
-          <mxCell parent="UiPhiFPgvjUD_hqrsICx-1" style="triangle;direction=west;fillColor=#FEFFDD;strokeColor=#181818;strokeWidth=0.5;shadow=0;fontSize=13;fontFamily=Arial;" vertex="1">
-            <mxGeometry height="8" width="21" x="271" y="88" as="geometry" />
-          </mxCell>
-        </UserObject>
-        <UserObject label="Etap przygotowania oferty stołówki.&#xa;Nie jest wykonywany przed każdym&#xa;pojedynczym zamówieniem." plantUmlId="note_3" plantUmlBaseStyle="shape=note;size=10;fillColor=#FEFFDD;strokeColor=#181818;strokeWidth=0.5;fontSize=13;fontColor=#000000;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=4;shadow=0;fontFamily=Arial;" plantUmlBaseValue="Etap przygotowania oferty stołówki.&#xa;Nie jest wykonywany przed każdym&#xa;pojedynczym zamówieniem." id="UiPhiFPgvjUD_hqrsICx-11">
-          <mxCell parent="UiPhiFPgvjUD_hqrsICx-1" style="shape=note;size=10;fillColor=#FEFFDD;strokeColor=#181818;strokeWidth=0.5;fontSize=13;fontColor=#000000;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=4;shadow=0;fontFamily=Arial;" vertex="1">
-            <mxGeometry height="56" width="250" x="291" y="64" as="geometry" />
-          </mxCell>
-        </UserObject>
-        <UserObject label="" plantUmlId="e_5" plantUmlBaseStyle="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="" id="UiPhiFPgvjUD_hqrsICx-12">
-          <mxCell edge="1" parent="UiPhiFPgvjUD_hqrsICx-1" source="UiPhiFPgvjUD_hqrsICx-9" style="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="UiPhiFPgvjUD_hqrsICx-13">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points">
-                <mxPoint x="163.5" y="125" />
-                <mxPoint x="694" y="125" />
-              </Array>
-              <mxPoint x="163.5" y="110" as="sourcePoint" />
-              <mxPoint x="694" y="140" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
+        <mxCell id="XAmZIYX_dtApzjqTd2CV-2" edge="1" parent="UiPhiFPgvjUD_hqrsICx-1" source="UiPhiFPgvjUD_hqrsICx-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" x="-0.4" as="geometry">
+            <Array as="points" />
+            <mxPoint x="700" y="90" as="sourcePoint" />
+            <mxPoint x="694" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
         <UserObject label="Aktualizacja dostępności dań" plantUmlId="action_8" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=0.5;whiteSpace=wrap;fontSize=13;align=left;spacingLeft=8;shadow=0;fontColor=#000000;fontFamily=Arial;" plantUmlBaseValue="Aktualizacja dostępności dań" id="UiPhiFPgvjUD_hqrsICx-13">
           <mxCell parent="UiPhiFPgvjUD_hqrsICx-1" style="rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=0.5;whiteSpace=wrap;fontSize=13;align=left;spacingLeft=8;shadow=0;fontColor=#000000;fontFamily=Arial;" vertex="1">
             <mxGeometry height="35" width="205" x="591.5" y="140" as="geometry" />
@@ -605,46 +577,20 @@
             </mxGeometry>
           </mxCell>
         </UserObject>
-        <UserObject label="Rejestracja opłaconego zamówienia" plantUmlId="action_133" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=0.5;whiteSpace=wrap;fontSize=13;align=left;spacingLeft=8;shadow=0;fontColor=#000000;fontFamily=Arial;" plantUmlBaseValue="Rejestracja opłaconego zamówienia" id="UiPhiFPgvjUD_hqrsICx-79">
+        <UserObject label="Rejestracja opłaconego zamówienia i ustawienie statusu &quot;Opłacone&quot;" plantUmlId="action_133" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=0.5;whiteSpace=wrap;fontSize=13;align=left;spacingLeft=8;shadow=0;fontColor=#000000;fontFamily=Arial;" plantUmlBaseValue="Rejestracja opłaconego zamówienia" id="UiPhiFPgvjUD_hqrsICx-79">
           <mxCell parent="UiPhiFPgvjUD_hqrsICx-1" style="rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=0.5;whiteSpace=wrap;fontSize=13;align=left;spacingLeft=8;shadow=0;fontColor=#000000;fontFamily=Arial;" vertex="1">
             <mxGeometry height="35" width="248" x="1462" y="1642" as="geometry" />
           </mxCell>
         </UserObject>
-        <UserObject label="" plantUmlId="e_134" plantUmlBaseStyle="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="" id="UiPhiFPgvjUD_hqrsICx-80">
-          <mxCell edge="1" parent="UiPhiFPgvjUD_hqrsICx-1" source="UiPhiFPgvjUD_hqrsICx-79" style="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="UiPhiFPgvjUD_hqrsICx-81">
-            <mxGeometry relative="1" as="geometry">
-              <mxPoint x="1586" y="1677" as="sourcePoint" />
-              <mxPoint x="1586" y="1697" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="Ustawienie statusu &quot;Opłacone&quot;" plantUmlId="action_135" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=0.5;whiteSpace=wrap;fontSize=13;align=left;spacingLeft=8;shadow=0;fontColor=#000000;fontFamily=Arial;" plantUmlBaseValue="Ustawienie statusu &quot;Opłacone&quot;" id="UiPhiFPgvjUD_hqrsICx-81">
-          <mxCell parent="UiPhiFPgvjUD_hqrsICx-1" style="rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=0.5;whiteSpace=wrap;fontSize=13;align=left;spacingLeft=8;shadow=0;fontColor=#000000;fontFamily=Arial;" vertex="1">
-            <mxGeometry height="35" width="215" x="1478.5" y="1697" as="geometry" />
-          </mxCell>
-        </UserObject>
         <UserObject label="" plantUmlId="e_136" plantUmlBaseStyle="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="" id="UiPhiFPgvjUD_hqrsICx-82">
-          <mxCell edge="1" parent="UiPhiFPgvjUD_hqrsICx-1" source="UiPhiFPgvjUD_hqrsICx-81" style="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="UiPhiFPgvjUD_hqrsICx-83">
+          <mxCell edge="1" parent="UiPhiFPgvjUD_hqrsICx-1" source="UiPhiFPgvjUD_hqrsICx-79" style="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UiPhiFPgvjUD_hqrsICx-85">
             <mxGeometry relative="1" as="geometry">
               <Array as="points">
                 <mxPoint x="1586" y="1737" />
                 <mxPoint x="694" y="1737" />
               </Array>
-              <mxPoint x="1586" y="1732" as="sourcePoint" />
-              <mxPoint x="694" y="1752" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="Odebranie nowego zamówienia" plantUmlId="action_139" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=0.5;whiteSpace=wrap;fontSize=13;align=left;spacingLeft=8;shadow=0;fontColor=#000000;fontFamily=Arial;" plantUmlBaseValue="Odebranie nowego zamówienia" id="UiPhiFPgvjUD_hqrsICx-83">
-          <mxCell parent="UiPhiFPgvjUD_hqrsICx-1" style="rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=0.5;whiteSpace=wrap;fontSize=13;align=left;spacingLeft=8;shadow=0;fontColor=#000000;fontFamily=Arial;" vertex="1">
-            <mxGeometry height="35" width="217" x="585.5" y="1752" as="geometry" />
-          </mxCell>
-        </UserObject>
-        <UserObject label="" plantUmlId="e_140" plantUmlBaseStyle="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="" id="UiPhiFPgvjUD_hqrsICx-84">
-          <mxCell edge="1" parent="UiPhiFPgvjUD_hqrsICx-1" source="UiPhiFPgvjUD_hqrsICx-83" style="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="UiPhiFPgvjUD_hqrsICx-85">
-            <mxGeometry relative="1" as="geometry">
-              <mxPoint x="694" y="1787" as="sourcePoint" />
-              <mxPoint x="694" y="1807" as="targetPoint" />
+              <mxPoint x="1586" y="1680" as="sourcePoint" />
+              <mxPoint x="694" y="1810" as="targetPoint" />
             </mxGeometry>
           </mxCell>
         </UserObject>
@@ -671,27 +617,14 @@
           </mxCell>
         </UserObject>
         <UserObject label="" plantUmlId="e_146" plantUmlBaseStyle="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="" id="UiPhiFPgvjUD_hqrsICx-88">
-          <mxCell edge="1" parent="UiPhiFPgvjUD_hqrsICx-1" source="UiPhiFPgvjUD_hqrsICx-87" style="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="UiPhiFPgvjUD_hqrsICx-89">
-            <mxGeometry relative="1" as="geometry">
+          <mxCell edge="1" parent="UiPhiFPgvjUD_hqrsICx-1" source="UiPhiFPgvjUD_hqrsICx-87" style="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;">
+            <mxGeometry relative="1" x="-0.0588" as="geometry">
               <Array as="points">
                 <mxPoint x="1586" y="1918" />
                 <mxPoint x="694" y="1918" />
               </Array>
               <mxPoint x="1586" y="1913" as="sourcePoint" />
-              <mxPoint x="694" y="1933" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="Przygotowanie posiłku" plantUmlId="action_149" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=0.5;whiteSpace=wrap;fontSize=13;align=left;spacingLeft=8;shadow=0;fontColor=#000000;fontFamily=Arial;" plantUmlBaseValue="Przygotowanie posiłku" id="UiPhiFPgvjUD_hqrsICx-89">
-          <mxCell parent="UiPhiFPgvjUD_hqrsICx-1" style="rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=0.5;whiteSpace=wrap;fontSize=13;align=left;spacingLeft=8;shadow=0;fontColor=#000000;fontFamily=Arial;" vertex="1">
-            <mxGeometry height="35" width="166" x="611" y="1933" as="geometry" />
-          </mxCell>
-        </UserObject>
-        <UserObject label="" plantUmlId="e_150" plantUmlBaseStyle="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="" id="UiPhiFPgvjUD_hqrsICx-90">
-          <mxCell edge="1" parent="UiPhiFPgvjUD_hqrsICx-1" source="UiPhiFPgvjUD_hqrsICx-89" style="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="UiPhiFPgvjUD_hqrsICx-91">
-            <mxGeometry relative="1" as="geometry">
-              <mxPoint x="694" y="1968" as="sourcePoint" />
-              <mxPoint x="694" y="1988" as="targetPoint" />
+              <mxPoint x="694" y="1990" as="targetPoint" />
             </mxGeometry>
           </mxCell>
         </UserObject>
@@ -701,86 +634,47 @@
           </mxCell>
         </UserObject>
         <UserObject label="" plantUmlId="e_152" plantUmlBaseStyle="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="" id="UiPhiFPgvjUD_hqrsICx-92">
-          <mxCell edge="1" parent="UiPhiFPgvjUD_hqrsICx-1" source="UiPhiFPgvjUD_hqrsICx-91" style="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="UiPhiFPgvjUD_hqrsICx-93">
-            <mxGeometry relative="1" as="geometry">
+          <mxCell edge="1" parent="UiPhiFPgvjUD_hqrsICx-1" source="UiPhiFPgvjUD_hqrsICx-91" style="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UiPhiFPgvjUD_hqrsICx-95">
+            <mxGeometry relative="1" x="-0.0569" as="geometry">
               <Array as="points">
                 <mxPoint x="694" y="2044" />
                 <mxPoint x="1586" y="2044" />
               </Array>
               <mxPoint x="694" y="2039" as="sourcePoint" />
-              <mxPoint x="1586" y="2059" as="targetPoint" />
+              <mxPoint x="1586" y="2110" as="targetPoint" />
             </mxGeometry>
           </mxCell>
         </UserObject>
-        <UserObject label="Aktualizacja statusu zamówienia" plantUmlId="action_155" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=0.5;whiteSpace=wrap;fontSize=13;align=left;spacingLeft=8;shadow=0;fontColor=#000000;fontFamily=Arial;" plantUmlBaseValue="Aktualizacja statusu zamówienia" id="UiPhiFPgvjUD_hqrsICx-93">
-          <mxCell parent="UiPhiFPgvjUD_hqrsICx-1" style="rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=0.5;whiteSpace=wrap;fontSize=13;align=left;spacingLeft=8;shadow=0;fontColor=#000000;fontFamily=Arial;" vertex="1">
-            <mxGeometry height="35" width="225" x="1473.5" y="2059" as="geometry" />
-          </mxCell>
-        </UserObject>
-        <UserObject label="" plantUmlId="e_156" plantUmlBaseStyle="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="" id="UiPhiFPgvjUD_hqrsICx-94">
-          <mxCell edge="1" parent="UiPhiFPgvjUD_hqrsICx-1" source="UiPhiFPgvjUD_hqrsICx-93" style="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="UiPhiFPgvjUD_hqrsICx-95">
-            <mxGeometry relative="1" as="geometry">
-              <mxPoint x="1586" y="2094" as="sourcePoint" />
-              <mxPoint x="1586" y="2114" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="Udostępnienie informacji&#xa;o gotowym zamówieniu" plantUmlId="action_157" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=0.5;whiteSpace=wrap;fontSize=13;align=left;spacingLeft=8;shadow=0;fontColor=#000000;fontFamily=Arial;" plantUmlBaseValue="Udostępnienie informacji&#xa;o gotowym zamówieniu" id="UiPhiFPgvjUD_hqrsICx-95">
+        <UserObject label="Ustawienie statusu &quot;Gotowe&quot;" plantUmlId="action_157" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=0.5;whiteSpace=wrap;fontSize=13;align=left;spacingLeft=8;shadow=0;fontColor=#000000;fontFamily=Arial;" plantUmlBaseValue="Udostępnienie informacji&#xa;o gotowym zamówieniu" id="UiPhiFPgvjUD_hqrsICx-95">
           <mxCell parent="UiPhiFPgvjUD_hqrsICx-1" style="rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=0.5;whiteSpace=wrap;fontSize=13;align=left;spacingLeft=8;shadow=0;fontColor=#000000;fontFamily=Arial;" vertex="1">
             <mxGeometry height="51" width="178" x="1497" y="2114" as="geometry" />
           </mxCell>
         </UserObject>
         <UserObject label="" plantUmlId="e_158" plantUmlBaseStyle="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="" id="UiPhiFPgvjUD_hqrsICx-96">
-          <mxCell edge="1" parent="UiPhiFPgvjUD_hqrsICx-1" source="UiPhiFPgvjUD_hqrsICx-95" style="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="UiPhiFPgvjUD_hqrsICx-97">
-            <mxGeometry relative="1" as="geometry">
+          <mxCell edge="1" parent="UiPhiFPgvjUD_hqrsICx-1" source="UiPhiFPgvjUD_hqrsICx-95" style="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;">
+            <mxGeometry relative="1" x="-0.0584" as="geometry">
               <Array as="points">
                 <mxPoint x="1586" y="2170" />
                 <mxPoint x="1050.5" y="2170" />
               </Array>
               <mxPoint x="1586" y="2165" as="sourcePoint" />
-              <mxPoint x="1050.5" y="2185" as="targetPoint" />
+              <mxPoint x="1050" y="2220" as="targetPoint" />
             </mxGeometry>
           </mxCell>
         </UserObject>
-        <UserObject label="Sprawdzenie statusu zamówienia" plantUmlId="action_161" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=0.5;whiteSpace=wrap;fontSize=13;align=left;spacingLeft=8;shadow=0;fontColor=#000000;fontFamily=Arial;" plantUmlBaseValue="Sprawdzenie statusu zamówienia" id="UiPhiFPgvjUD_hqrsICx-97">
+        <UserObject label="Zgłoszenie się po odbiór i przedstawienie numeru zamówienia" plantUmlId="action_163" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=0.5;whiteSpace=wrap;fontSize=13;align=left;spacingLeft=8;shadow=0;fontColor=#000000;fontFamily=Arial;" plantUmlBaseValue="Zgłoszenie się po odbiór" id="UiPhiFPgvjUD_hqrsICx-99">
           <mxCell parent="UiPhiFPgvjUD_hqrsICx-1" style="rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=0.5;whiteSpace=wrap;fontSize=13;align=left;spacingLeft=8;shadow=0;fontColor=#000000;fontFamily=Arial;" vertex="1">
-            <mxGeometry height="35" width="228" x="936.5" y="2185" as="geometry" />
-          </mxCell>
-        </UserObject>
-        <UserObject label="" plantUmlId="e_162" plantUmlBaseStyle="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="" id="UiPhiFPgvjUD_hqrsICx-98">
-          <mxCell edge="1" parent="UiPhiFPgvjUD_hqrsICx-1" source="UiPhiFPgvjUD_hqrsICx-97" style="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="UiPhiFPgvjUD_hqrsICx-99">
-            <mxGeometry relative="1" as="geometry">
-              <mxPoint x="1050.5" y="2220" as="sourcePoint" />
-              <mxPoint x="1050.5" y="2240" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="Zgłoszenie się po odbiór" plantUmlId="action_163" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=0.5;whiteSpace=wrap;fontSize=13;align=left;spacingLeft=8;shadow=0;fontColor=#000000;fontFamily=Arial;" plantUmlBaseValue="Zgłoszenie się po odbiór" id="UiPhiFPgvjUD_hqrsICx-99">
-          <mxCell parent="UiPhiFPgvjUD_hqrsICx-1" style="rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=0.5;whiteSpace=wrap;fontSize=13;align=left;spacingLeft=8;shadow=0;fontColor=#000000;fontFamily=Arial;" vertex="1">
-            <mxGeometry height="35" width="179" x="961" y="2240" as="geometry" />
-          </mxCell>
-        </UserObject>
-        <UserObject label="" plantUmlId="e_164" plantUmlBaseStyle="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="" id="UiPhiFPgvjUD_hqrsICx-100">
-          <mxCell edge="1" parent="UiPhiFPgvjUD_hqrsICx-1" source="UiPhiFPgvjUD_hqrsICx-99" style="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="UiPhiFPgvjUD_hqrsICx-101">
-            <mxGeometry relative="1" as="geometry">
-              <mxPoint x="1050.5" y="2275" as="sourcePoint" />
-              <mxPoint x="1050.5" y="2295" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="Przedstawienie numeru zamówienia" plantUmlId="action_165" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=0.5;whiteSpace=wrap;fontSize=13;align=left;spacingLeft=8;shadow=0;fontColor=#000000;fontFamily=Arial;" plantUmlBaseValue="Przedstawienie numeru zamówienia" id="UiPhiFPgvjUD_hqrsICx-101">
-          <mxCell parent="UiPhiFPgvjUD_hqrsICx-1" style="rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=0.5;whiteSpace=wrap;fontSize=13;align=left;spacingLeft=8;shadow=0;fontColor=#000000;fontFamily=Arial;" vertex="1">
-            <mxGeometry height="35" width="245" x="928" y="2295" as="geometry" />
+            <mxGeometry height="51" width="179" x="961" y="2224" as="geometry" />
           </mxCell>
         </UserObject>
         <UserObject label="" plantUmlId="e_166" plantUmlBaseStyle="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="" id="UiPhiFPgvjUD_hqrsICx-102">
-          <mxCell edge="1" parent="UiPhiFPgvjUD_hqrsICx-1" source="UiPhiFPgvjUD_hqrsICx-101" style="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="UiPhiFPgvjUD_hqrsICx-103">
-            <mxGeometry relative="1" as="geometry">
+          <mxCell edge="1" parent="UiPhiFPgvjUD_hqrsICx-1" style="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="UiPhiFPgvjUD_hqrsICx-103">
+            <mxGeometry relative="1" x="0.1161" as="geometry">
               <Array as="points">
                 <mxPoint x="1050.5" y="2335" />
                 <mxPoint x="694" y="2335" />
               </Array>
-              <mxPoint x="1050.5" y="2330" as="sourcePoint" />
+              <mxPoint x="1050" y="2280" as="sourcePoint" />
               <mxPoint x="694" y="2350" as="targetPoint" />
             </mxGeometry>
           </mxCell>
@@ -881,7 +775,7 @@
           </mxCell>
         </UserObject>
         <UserObject label="Tak" plantUmlId="e_194" plantUmlBaseStyle="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;verticalAlign=bottom;labelPosition=left;align=right;exitX=0;exitY=0.5;exitDx=0;exitDy=0;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="Tak" id="UiPhiFPgvjUD_hqrsICx-115">
-          <mxCell edge="1" parent="UiPhiFPgvjUD_hqrsICx-1" source="UiPhiFPgvjUD_hqrsICx-105" style="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;verticalAlign=bottom;labelPosition=left;align=right;exitX=0;exitY=0.5;exitDx=0;exitDy=0;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="UiPhiFPgvjUD_hqrsICx-116">
+          <mxCell edge="1" parent="UiPhiFPgvjUD_hqrsICx-1" source="UiPhiFPgvjUD_hqrsICx-105" style="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;verticalAlign=bottom;labelPosition=left;align=right;exitX=0;exitY=0.5;exitDx=0;exitDy=0;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UiPhiFPgvjUD_hqrsICx-118">
             <mxGeometry relative="1" x="-1" as="geometry">
               <Array as="points">
                 <mxPoint x="565" y="2420.5" />
@@ -889,20 +783,7 @@
                 <mxPoint x="694" y="2730" />
               </Array>
               <mxPoint x="609" y="2420.5" as="sourcePoint" />
-              <mxPoint x="694" y="2750" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="Wydanie zamówienia" plantUmlId="action_198" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=0.5;whiteSpace=wrap;fontSize=13;align=left;spacingLeft=8;shadow=0;fontColor=#000000;fontFamily=Arial;" plantUmlBaseValue="Wydanie zamówienia" id="UiPhiFPgvjUD_hqrsICx-116">
-          <mxCell parent="UiPhiFPgvjUD_hqrsICx-1" style="rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=0.5;whiteSpace=wrap;fontSize=13;align=left;spacingLeft=8;shadow=0;fontColor=#000000;fontFamily=Arial;" vertex="1">
-            <mxGeometry height="35" width="151" x="618.5" y="2750" as="geometry" />
-          </mxCell>
-        </UserObject>
-        <UserObject label="" plantUmlId="e_199" plantUmlBaseStyle="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="" id="UiPhiFPgvjUD_hqrsICx-117">
-          <mxCell edge="1" parent="UiPhiFPgvjUD_hqrsICx-1" source="UiPhiFPgvjUD_hqrsICx-116" style="endArrow=classic;endSize=8;strokeColor=#444444;fontSize=13;fontFamily=Arial;curved=0;rounded=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="UiPhiFPgvjUD_hqrsICx-118">
-            <mxGeometry relative="1" as="geometry">
-              <mxPoint x="694" y="2785" as="sourcePoint" />
-              <mxPoint x="694" y="2805" as="targetPoint" />
+              <mxPoint x="694.0000000000002" y="2750" as="targetPoint" />
             </mxGeometry>
           </mxCell>
         </UserObject>
