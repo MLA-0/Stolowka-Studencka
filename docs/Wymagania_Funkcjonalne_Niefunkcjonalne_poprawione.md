@@ -27,7 +27,7 @@
 5. Jeżeli klient zrezygnuje z ponowienia płatności, system anuluje nieopłacone zamówienie.
 6. Po anulowaniu zamówienia klient otrzymuje informację o jego anulowaniu.
 
-**4. Śledzenie statusu zamówienia [M]** Jako klient, chcę sprawdzać aktualny status zamówienia i otrzymywać informację o gotowości posiłku, aby wiedzieć, kiedy zgłosić się po odbiór.
+**4. Śledzenie statusu zamówienia [S]** Jako klient, chcę sprawdzać aktualny status zamówienia i otrzymywać informację o gotowości posiłku, aby wiedzieć, kiedy zgłosić się po odbiór.
 
 1. Klient może sprawdzić aktualny status swojego zamówienia.
 2. System udostępnia klientowi statusy zamówienia: „Opłacone”, „W przygotowaniu”, „Gotowe do odbioru” oraz „Wydane”.
@@ -67,7 +67,7 @@ Pracownik stołówki
 
 Administrator
 
-**9. Przygotowanie i publikacja menu [M]** Jako administrator, chcę dodawać lub aktualizować menu, aby aktualna oferta stołówki mogła zostać udostępniona klientom.
+**9. Przygotowanie i publikacja menu [S]** Jako administrator, chcę dodawać lub aktualizować menu, aby aktualna oferta stołówki mogła zostać udostępniona klientom.
 
 1. Administrator może dodać menu lub zaktualizować istniejące menu.
 2. Przygotowanie lub aktualizacja menu jest odrębnym etapem i nie musi być wykonywana przed każdym pojedynczym zamówieniem.
@@ -81,21 +81,26 @@ System
 2. Po rejestracji system ustawia status zamówienia na „Opłacone”.
 3. Zamówienie, dla którego nie otrzymano potwierdzenia pozytywnego wyniku płatności, nie może zostać zarejestrowane jako opłacone.
 
+**11. Program lojalnościowy [C]**. Jako system stołówki, chcę rejestrować którzy klienci często składają zamówienia, aby zachęcać ich do kolejnych zakupów ofertami promocji
+1. Po otrzymaniu potwierdzenia opłaconego zamówienia klientowi przypisywane jest 5 punktów.
+2. Jeżeli klient osiągnie minimum 30 punktów do jego następnego zamówienia może dodać opcję "rabat" w fazie opłacania.
+3. Po wykorzystaniu rabatu, od jego konta odejmowane jest 30 punktów, a opcja "rabat" jest niedostępna do kliknięcia do momentu gdy klient znów nazbiera minimum 30 punktów.
+
+
 Wymagania wykluczone (Won't have)
 
 1. Rozliczanie płatności gotówkowych przy kasie w aplikacji.
 2. Dzielenie rachunku (split bill) między użytkowników.
-3. Program lojalnościowy.
-4. Monitorowanie premii pracowników, w tym naliczanie punktów za wydane zamówienia i prezentowanie statystyk dziennych, tygodniowych lub miesięcznych.
-5. Rozbudowana obsługa kont pracowników obejmująca wylogowywanie oraz blokowanie jednoczesnego logowania na to samo konto z różnych urządzeń.
-6. Konfigurowanie godzin przyjmowania zamówień i blokowanie składania zamówień poza zdefiniowanymi godzinami pracy stołówki.
-7. Automatyczne anulowanie nieopłaconego zamówienia wyłącznie z powodu upływu określonego czasu, np. 15 minut.
-8. Automatyczne zwracanie środków za już opłacone zamówienie.
+3. Monitorowanie premii pracowników, w tym naliczanie punktów za wydane zamówienia i prezentowanie statystyk dziennych, tygodniowych lub miesięcznych.
+4. Rozbudowana obsługa kont pracowników obejmująca wylogowywanie oraz blokowanie jednoczesnego logowania na to samo konto z różnych urządzeń.
+5. Konfigurowanie godzin przyjmowania zamówień i blokowanie składania zamówień poza zdefiniowanymi godzinami pracy stołówki.
+6. Automatyczne anulowanie nieopłaconego zamówienia wyłącznie z powodu upływu określonego czasu, np. 15 minut.
+7. Automatyczne zwracanie środków za już opłacone zamówienie.
 
 2. Wymagania niefunkcjonalne
 
-- **Wydajność i skalowalność:** System musi obsłużyć nagłe skoki ruchu wynikające z przerw między zajęciami, umożliwiając jednoczesne, bezproblemowe korzystanie z aplikacji przez minimum 500 użytkowników na jednym wydziale.
+- **Wydajność i skalowalność:** System musi obsłużyć nagłe skoki ruchu wynikające z długich przerw(30 minutowych) między zajęciami, umożliwiając jednoczesne, bezproblemowe korzystanie z aplikacji przez minimum 500 użytkowników na jednym wydziale.
 - **Użyteczność:** Interfejs użytkownika musi być w pełni responsywny i zaprojektowany w pierwszej kolejności z myślą o ekranach urządzeń mobilnych.
 - **Bezpieczeństwo i autoryzacja:** Konta pracowników muszą być chronione loginem i hasłem.
-- **Dostępność (Availability):** System powinien gwarantować bezawaryjne działanie na poziomie 99,9% w zdefiniowanych godzinach otwarcia stołówki.
+- **Dostępność (Availability):** System powinien gwarantować bezawaryjne działanie na poziomie 99,9% w zdefiniowanych godzinach(od 8 do 19) otwarcia stołówki.
 - **Aktualizacja danych w czasie rzeczywistym:** Status zamówienia prezentowany klientowi oraz informacje o zamówieniach wykorzystywane przez pracownika powinny aktualizować się automatycznie, bez konieczności ręcznego przeładowywania strony.
