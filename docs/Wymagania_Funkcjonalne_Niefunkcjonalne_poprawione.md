@@ -40,15 +40,22 @@
 3. Po odmowie wydania klient może ponownie przedstawić numer zamówienia do weryfikacji.
 4. Zamówienie może zostać wydane klientowi po prawidłowej weryfikacji numeru.
 
+**6. Konta klientów [S]**. Jako klient, chcę przeglądać swoją historię zamówień, aby zobaczyć co zamawiałem w przeszłości
+1. Klient może stworzyć własne konto podając swoje dane logowania.
+2. Każdemu kontu przypisywane jest unikalne id.
+3. Zamówienia są przechowywane lokalnie w pamięci urządzenia z którego dokonano zamówienia oraz na serwerze aplikacji.
+4. Klienci bez kont nie mają wglądu w historię swoich zamówień bo takowe nie mają przypisanego id klienta
+
+
 Pracownik stołówki
 
-**6. Zarządzanie dostępnością dań [M]** Jako pracownik stołówki, chcę aktualizować dostępność dań, aby klienci mogli zamawiać wyłącznie pozycje, które są dostępne.
+**7. Zarządzanie dostępnością dań [M]** Jako pracownik stołówki, chcę aktualizować dostępność dań, aby klienci mogli zamawiać wyłącznie pozycje, które są dostępne.
 
 1. Pracownik może aktualizować informację o dostępności dań w menu.
 2. Zmiana dostępności jest uwzględniana w aktualnym menu udostępnianym klientom.
 3. Podczas składania zamówienia system sprawdza dostępność dań na podstawie aktualnych informacji.
 
-**7. Realizacja aktywnych zamówień [M]** Jako pracownik stołówki, chcę otrzymywać opłacone zamówienia i aktualizować ich status w trakcie przygotowywania, aby prawidłowo organizować realizację posiłków.
+**8. Realizacja aktywnych zamówień [M]** Jako pracownik stołówki, chcę otrzymywać opłacone zamówienia i aktualizować ich status w trakcie przygotowywania, aby prawidłowo organizować realizację posiłków.
 
 1. Pracownik otrzymuje informację o nowym opłaconym zamówieniu.
 2. Pracownik może przyjąć zamówienie do realizacji.
@@ -57,7 +64,7 @@ Pracownik stołówki
 5. Po przygotowaniu posiłku pracownik oznacza zamówienie jako „Gotowe”.
 6. Po oznaczeniu zamówienia jako gotowe system aktualizuje jego status i udostępnia klientowi informację o gotowości do odbioru.
 
-**8. Weryfikacja numeru i wydanie zamówienia [M]** Jako pracownik stołówki, chcę weryfikować numer zamówienia przedstawiony przez klienta, aby wydawać posiłki właściwym osobom.
+**9. Weryfikacja numeru i wydanie zamówienia [M]** Jako pracownik stołówki, chcę weryfikować numer zamówienia przedstawiony przez klienta, aby wydawać posiłki właściwym osobom.
 
 1. Pracownik weryfikuje numer zamówienia przedstawiony przez klienta.
 2. Jeżeli numer jest nieprawidłowy, pracownik odmawia wydania zamówienia.
@@ -67,7 +74,7 @@ Pracownik stołówki
 
 Administrator
 
-**9. Przygotowanie i publikacja menu [S]** Jako administrator, chcę dodawać lub aktualizować menu, aby aktualna oferta stołówki mogła zostać udostępniona klientom.
+**10. Przygotowanie i publikacja menu [S]** Jako administrator, chcę dodawać lub aktualizować menu, aby aktualna oferta stołówki mogła zostać udostępniona klientom.
 
 1. Administrator może dodać menu lub zaktualizować istniejące menu.
 2. Przygotowanie lub aktualizacja menu jest odrębnym etapem i nie musi być wykonywana przed każdym pojedynczym zamówieniem.
@@ -75,14 +82,14 @@ Administrator
 
 System
 
-**10. Rejestracja opłaconego zamówienia [M]** Jako system stołówki, chcę rejestrować zamówienie po potwierdzeniu pozytywnego wyniku płatności, aby do realizacji trafiały zamówienia opłacone.
+**11. Rejestracja opłaconego zamówienia [M]** Jako system stołówki, chcę rejestrować zamówienie po potwierdzeniu pozytywnego wyniku płatności, aby do realizacji trafiały zamówienia opłacone.
 
 1. Po otrzymaniu potwierdzenia pozytywnego wyniku płatności system rejestruje opłacone zamówienie.
 2. Po rejestracji system ustawia status zamówienia na „Opłacone”.
 3. Zamówienie, dla którego nie otrzymano potwierdzenia pozytywnego wyniku płatności, nie może zostać zarejestrowane jako opłacone.
 
-**11. Program lojalnościowy [C]**. Jako system stołówki, chcę rejestrować którzy klienci często składają zamówienia, aby zachęcać ich do kolejnych zakupów ofertami promocji
-1. Po otrzymaniu potwierdzenia opłaconego zamówienia klientowi przypisywane jest 5 punktów.
+**12. Program lojalnościowy [C]**. Jako system stołówki, chcę rejestrować którzy klienci często składają zamówienia, aby zachęcać ich do kolejnych zakupów ofertami promocji
+1. Po otrzymaniu potwierdzenia opłaconego zamówienia odpowiedniemu id przypisywane jest 5 punktów.
 2. Jeżeli klient osiągnie minimum 30 punktów do jego następnego zamówienia może dodać opcję "rabat" w fazie opłacania.
 3. Po wykorzystaniu rabatu, od jego konta odejmowane jest 30 punktów, a opcja "rabat" jest niedostępna do kliknięcia do momentu gdy klient znów nazbiera minimum 30 punktów.
 
