@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("StolowkaStudencka")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e37d2f9c8bc3fc6e39a5141aedc8fa2905b1ceaa")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dc8c27689ef13177b9a084e5891a784f67631cbc")]
 [assembly: System.Reflection.AssemblyProductAttribute("StolowkaStudencka")]
 [assembly: System.Reflection.AssemblyTitleAttribute("StolowkaStudencka")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
