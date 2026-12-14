@@ -1,0 +1,585 @@
+### YamlMime:ManagedReference
+items:
+- uid: StolowkaStudencka.Zamowienie
+  commentId: T:StolowkaStudencka.Zamowienie
+  id: Zamowienie
+  parent: StolowkaStudencka
+  children:
+  - StolowkaStudencka.Zamowienie.#ctor(System.String)
+  - StolowkaStudencka.Zamowienie.NazwaStanu
+  - StolowkaStudencka.Zamowienie.Numer
+  - StolowkaStudencka.Zamowienie.OznaczJakoGotowe
+  - StolowkaStudencka.Zamowienie.OznaczJakoNiedostepne
+  - StolowkaStudencka.Zamowienie.RozpocznijPrzygotowanie
+  - StolowkaStudencka.Zamowienie.Wydaj(System.String)
+  langs:
+  - csharp
+  - vb
+  name: Zamowienie
+  nameWithType: Zamowienie
+  fullName: StolowkaStudencka.Zamowienie
+  type: Class
+  source:
+    remote:
+      path: docs/StolowkaStudencka/Zamowienie.cs
+      branch: Szymon
+      repo: https://github.com/MLA-0/Stolowka-Studencka.git
+    id: Zamowienie
+    path: StolowkaStudencka/Zamowienie.cs
+    startLine: 6
+  assemblies:
+  - StolowkaStudencka
+  namespace: StolowkaStudencka
+  summary: >-
+    Zamówienie w stołówce. Pełni rolę kontekstu we wzorcu Stan: deleguje operacje
+
+    do aktualnego stanu, który decyduje, czy są dozwolone i jakie przejście wykonać.
+  example: []
+  syntax:
+    content: public sealed class Zamowienie
+    content.vb: Public NotInheritable Class Zamowienie
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: StolowkaStudencka.Zamowienie.#ctor(System.String)
+  commentId: M:StolowkaStudencka.Zamowienie.#ctor(System.String)
+  id: '#ctor(System.String)'
+  parent: StolowkaStudencka.Zamowienie
+  langs:
+  - csharp
+  - vb
+  name: Zamowienie(string)
+  nameWithType: Zamowienie.Zamowienie(string)
+  fullName: StolowkaStudencka.Zamowienie.Zamowienie(string)
+  type: Constructor
+  source:
+    remote:
+      path: docs/StolowkaStudencka/Zamowienie.cs
+      branch: Szymon
+      repo: https://github.com/MLA-0/Stolowka-Studencka.git
+    id: .ctor
+    path: StolowkaStudencka/Zamowienie.cs
+    startLine: 15
+  assemblies:
+  - StolowkaStudencka
+  namespace: StolowkaStudencka
+  summary: Tworzy opłacone zamówienie w stanie początkowym "Opłacone".
+  example: []
+  syntax:
+    content: public Zamowienie(string numer)
+    parameters:
+    - id: numer
+      type: System.String
+      description: Unikalny numer zamówienia.
+    content.vb: Public Sub New(numer As String)
+  overload: StolowkaStudencka.Zamowienie.#ctor*
+  exceptions:
+  - type: System.ArgumentException
+    commentId: T:System.ArgumentException
+    description: Numer jest pusty lub składa się z samych białych znaków.
+  nameWithType.vb: Zamowienie.New(String)
+  fullName.vb: StolowkaStudencka.Zamowienie.New(String)
+  name.vb: New(String)
+- uid: StolowkaStudencka.Zamowienie.Numer
+  commentId: P:StolowkaStudencka.Zamowienie.Numer
+  id: Numer
+  parent: StolowkaStudencka.Zamowienie
+  langs:
+  - csharp
+  - vb
+  name: Numer
+  nameWithType: Zamowienie.Numer
+  fullName: StolowkaStudencka.Zamowienie.Numer
+  type: Property
+  source:
+    remote:
+      path: docs/StolowkaStudencka/Zamowienie.cs
+      branch: Szymon
+      repo: https://github.com/MLA-0/Stolowka-Studencka.git
+    id: Numer
+    path: StolowkaStudencka/Zamowienie.cs
+    startLine: 27
+  assemblies:
+  - StolowkaStudencka
+  namespace: StolowkaStudencka
+  summary: Numer zamówienia, którym klient odbiera posiłek.
+  example: []
+  syntax:
+    content: public string Numer { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public ReadOnly Property Numer As String
+  overload: StolowkaStudencka.Zamowienie.Numer*
+- uid: StolowkaStudencka.Zamowienie.NazwaStanu
+  commentId: P:StolowkaStudencka.Zamowienie.NazwaStanu
+  id: NazwaStanu
+  parent: StolowkaStudencka.Zamowienie
+  langs:
+  - csharp
+  - vb
+  name: NazwaStanu
+  nameWithType: Zamowienie.NazwaStanu
+  fullName: StolowkaStudencka.Zamowienie.NazwaStanu
+  type: Property
+  source:
+    remote:
+      path: docs/StolowkaStudencka/Zamowienie.cs
+      branch: Szymon
+      repo: https://github.com/MLA-0/Stolowka-Studencka.git
+    id: NazwaStanu
+    path: StolowkaStudencka/Zamowienie.cs
+    startLine: 30
+  assemblies:
+  - StolowkaStudencka
+  namespace: StolowkaStudencka
+  summary: Czytelna nazwa aktualnego stanu zamówienia, np. "W przygotowaniu".
+  example: []
+  syntax:
+    content: public string NazwaStanu { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public ReadOnly Property NazwaStanu As String
+  overload: StolowkaStudencka.Zamowienie.NazwaStanu*
+- uid: StolowkaStudencka.Zamowienie.RozpocznijPrzygotowanie
+  commentId: M:StolowkaStudencka.Zamowienie.RozpocznijPrzygotowanie
+  id: RozpocznijPrzygotowanie
+  parent: StolowkaStudencka.Zamowienie
+  langs:
+  - csharp
+  - vb
+  name: RozpocznijPrzygotowanie()
+  nameWithType: Zamowienie.RozpocznijPrzygotowanie()
+  fullName: StolowkaStudencka.Zamowienie.RozpocznijPrzygotowanie()
+  type: Method
+  source:
+    remote:
+      path: docs/StolowkaStudencka/Zamowienie.cs
+      branch: Szymon
+      repo: https://github.com/MLA-0/Stolowka-Studencka.git
+    id: RozpocznijPrzygotowanie
+    path: StolowkaStudencka/Zamowienie.cs
+    startLine: 36
+  assemblies:
+  - StolowkaStudencka
+  namespace: StolowkaStudencka
+  summary: Rozpoczyna przygotowanie zamówienia (stan "Opłacone" przechodzi w "W przygotowaniu").
+  example: []
+  syntax:
+    content: public void RozpocznijPrzygotowanie()
+    content.vb: Public Sub RozpocznijPrzygotowanie()
+  overload: StolowkaStudencka.Zamowienie.RozpocznijPrzygotowanie*
+  exceptions:
+  - type: StolowkaStudencka.NiedozwolonaOperacjaException
+    commentId: T:StolowkaStudencka.NiedozwolonaOperacjaException
+    description: Operacja nie jest dozwolona w aktualnym stanie.
+- uid: StolowkaStudencka.Zamowienie.OznaczJakoGotowe
+  commentId: M:StolowkaStudencka.Zamowienie.OznaczJakoGotowe
+  id: OznaczJakoGotowe
+  parent: StolowkaStudencka.Zamowienie
+  langs:
+  - csharp
+  - vb
+  name: OznaczJakoGotowe()
+  nameWithType: Zamowienie.OznaczJakoGotowe()
+  fullName: StolowkaStudencka.Zamowienie.OznaczJakoGotowe()
+  type: Method
+  source:
+    remote:
+      path: docs/StolowkaStudencka/Zamowienie.cs
+      branch: Szymon
+      repo: https://github.com/MLA-0/Stolowka-Studencka.git
+    id: OznaczJakoGotowe
+    path: StolowkaStudencka/Zamowienie.cs
+    startLine: 42
+  assemblies:
+  - StolowkaStudencka
+  namespace: StolowkaStudencka
+  summary: Oznacza zamówienie jako gotowe do odbioru (stan "W przygotowaniu" przechodzi w "Gotowe do odbioru").
+  example: []
+  syntax:
+    content: public void OznaczJakoGotowe()
+    content.vb: Public Sub OznaczJakoGotowe()
+  overload: StolowkaStudencka.Zamowienie.OznaczJakoGotowe*
+  exceptions:
+  - type: StolowkaStudencka.NiedozwolonaOperacjaException
+    commentId: T:StolowkaStudencka.NiedozwolonaOperacjaException
+    description: Operacja nie jest dozwolona w aktualnym stanie.
+- uid: StolowkaStudencka.Zamowienie.OznaczJakoNiedostepne
+  commentId: M:StolowkaStudencka.Zamowienie.OznaczJakoNiedostepne
+  id: OznaczJakoNiedostepne
+  parent: StolowkaStudencka.Zamowienie
+  langs:
+  - csharp
+  - vb
+  name: OznaczJakoNiedostepne()
+  nameWithType: Zamowienie.OznaczJakoNiedostepne()
+  fullName: StolowkaStudencka.Zamowienie.OznaczJakoNiedostepne()
+  type: Method
+  source:
+    remote:
+      path: docs/StolowkaStudencka/Zamowienie.cs
+      branch: Szymon
+      repo: https://github.com/MLA-0/Stolowka-Studencka.git
+    id: OznaczJakoNiedostepne
+    path: StolowkaStudencka/Zamowienie.cs
+    startLine: 48
+  assemblies:
+  - StolowkaStudencka
+  namespace: StolowkaStudencka
+  summary: Oznacza zamówienie jako niedostępne. Możliwe ze stanów "Opłacone" i "W przygotowaniu".
+  example: []
+  syntax:
+    content: public void OznaczJakoNiedostepne()
+    content.vb: Public Sub OznaczJakoNiedostepne()
+  overload: StolowkaStudencka.Zamowienie.OznaczJakoNiedostepne*
+  exceptions:
+  - type: StolowkaStudencka.NiedozwolonaOperacjaException
+    commentId: T:StolowkaStudencka.NiedozwolonaOperacjaException
+    description: Operacja nie jest dozwolona w aktualnym stanie.
+- uid: StolowkaStudencka.Zamowienie.Wydaj(System.String)
+  commentId: M:StolowkaStudencka.Zamowienie.Wydaj(System.String)
+  id: Wydaj(System.String)
+  parent: StolowkaStudencka.Zamowienie
+  langs:
+  - csharp
+  - vb
+  name: Wydaj(string)
+  nameWithType: Zamowienie.Wydaj(string)
+  fullName: StolowkaStudencka.Zamowienie.Wydaj(string)
+  type: Method
+  source:
+    remote:
+      path: docs/StolowkaStudencka/Zamowienie.cs
+      branch: Szymon
+      repo: https://github.com/MLA-0/Stolowka-Studencka.git
+    id: Wydaj
+    path: StolowkaStudencka/Zamowienie.cs
+    startLine: 57
+  assemblies:
+  - StolowkaStudencka
+  namespace: StolowkaStudencka
+  summary: >-
+    Wydaje zamówienie klientowi po sprawdzeniu numeru (stan "Gotowe do odbioru" przechodzi w "Wydane").
+
+    Numer jest weryfikowany przed sprawdzeniem stanu.
+  example: []
+  syntax:
+    content: public void Wydaj(string podanyNumer)
+    parameters:
+    - id: podanyNumer
+      type: System.String
+      description: Numer zamówienia przedstawiony przez klienta.
+    content.vb: Public Sub Wydaj(podanyNumer As String)
+  overload: StolowkaStudencka.Zamowienie.Wydaj*
+  exceptions:
+  - type: StolowkaStudencka.BlednyNumerZamowieniaException
+    commentId: T:StolowkaStudencka.BlednyNumerZamowieniaException
+    description: Podany numer nie zgadza się z numerem zamówienia.
+  - type: StolowkaStudencka.NiedozwolonaOperacjaException
+    commentId: T:StolowkaStudencka.NiedozwolonaOperacjaException
+    description: Zamówienie nie jest w stanie "Gotowe do odbioru".
+  nameWithType.vb: Zamowienie.Wydaj(String)
+  fullName.vb: StolowkaStudencka.Zamowienie.Wydaj(String)
+  name.vb: Wydaj(String)
+references:
+- uid: StolowkaStudencka
+  commentId: N:StolowkaStudencka
+  name: StolowkaStudencka
+  nameWithType: StolowkaStudencka
+  fullName: StolowkaStudencka
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.ArgumentException
+  commentId: T:System.ArgumentException
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.argumentexception
+  name: ArgumentException
+  nameWithType: ArgumentException
+  fullName: System.ArgumentException
+- uid: StolowkaStudencka.Zamowienie.#ctor*
+  commentId: Overload:StolowkaStudencka.Zamowienie.#ctor
+  href: StolowkaStudencka.Zamowienie.html#StolowkaStudencka_Zamowienie__ctor_System_String_
+  name: Zamowienie
+  nameWithType: Zamowienie.Zamowienie
+  fullName: StolowkaStudencka.Zamowienie.Zamowienie
+  nameWithType.vb: Zamowienie.New
+  fullName.vb: StolowkaStudencka.Zamowienie.New
+  name.vb: New
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: StolowkaStudencka.Zamowienie.Numer*
+  commentId: Overload:StolowkaStudencka.Zamowienie.Numer
+  href: StolowkaStudencka.Zamowienie.html#StolowkaStudencka_Zamowienie_Numer
+  name: Numer
+  nameWithType: Zamowienie.Numer
+  fullName: StolowkaStudencka.Zamowienie.Numer
+- uid: StolowkaStudencka.Zamowienie.NazwaStanu*
+  commentId: Overload:StolowkaStudencka.Zamowienie.NazwaStanu
+  href: StolowkaStudencka.Zamowienie.html#StolowkaStudencka_Zamowienie_NazwaStanu
+  name: NazwaStanu
+  nameWithType: Zamowienie.NazwaStanu
+  fullName: StolowkaStudencka.Zamowienie.NazwaStanu
+- uid: StolowkaStudencka.NiedozwolonaOperacjaException
+  commentId: T:StolowkaStudencka.NiedozwolonaOperacjaException
+  href: StolowkaStudencka.NiedozwolonaOperacjaException.html
+  name: NiedozwolonaOperacjaException
+  nameWithType: NiedozwolonaOperacjaException
+  fullName: StolowkaStudencka.NiedozwolonaOperacjaException
+- uid: StolowkaStudencka.Zamowienie.RozpocznijPrzygotowanie*
+  commentId: Overload:StolowkaStudencka.Zamowienie.RozpocznijPrzygotowanie
+  href: StolowkaStudencka.Zamowienie.html#StolowkaStudencka_Zamowienie_RozpocznijPrzygotowanie
+  name: RozpocznijPrzygotowanie
+  nameWithType: Zamowienie.RozpocznijPrzygotowanie
+  fullName: StolowkaStudencka.Zamowienie.RozpocznijPrzygotowanie
+- uid: StolowkaStudencka.Zamowienie.OznaczJakoGotowe*
+  commentId: Overload:StolowkaStudencka.Zamowienie.OznaczJakoGotowe
+  href: StolowkaStudencka.Zamowienie.html#StolowkaStudencka_Zamowienie_OznaczJakoGotowe
+  name: OznaczJakoGotowe
+  nameWithType: Zamowienie.OznaczJakoGotowe
+  fullName: StolowkaStudencka.Zamowienie.OznaczJakoGotowe
+- uid: StolowkaStudencka.Zamowienie.OznaczJakoNiedostepne*
+  commentId: Overload:StolowkaStudencka.Zamowienie.OznaczJakoNiedostepne
+  href: StolowkaStudencka.Zamowienie.html#StolowkaStudencka_Zamowienie_OznaczJakoNiedostepne
+  name: OznaczJakoNiedostepne
+  nameWithType: Zamowienie.OznaczJakoNiedostepne
+  fullName: StolowkaStudencka.Zamowienie.OznaczJakoNiedostepne
+- uid: StolowkaStudencka.BlednyNumerZamowieniaException
+  commentId: T:StolowkaStudencka.BlednyNumerZamowieniaException
+  href: StolowkaStudencka.BlednyNumerZamowieniaException.html
+  name: BlednyNumerZamowieniaException
+  nameWithType: BlednyNumerZamowieniaException
+  fullName: StolowkaStudencka.BlednyNumerZamowieniaException
+- uid: StolowkaStudencka.Zamowienie.Wydaj*
+  commentId: Overload:StolowkaStudencka.Zamowienie.Wydaj
+  href: StolowkaStudencka.Zamowienie.html#StolowkaStudencka_Zamowienie_Wydaj_System_String_
+  name: Wydaj
+  nameWithType: Zamowienie.Wydaj
+  fullName: StolowkaStudencka.Zamowienie.Wydaj

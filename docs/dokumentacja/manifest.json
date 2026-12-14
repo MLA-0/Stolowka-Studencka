@@ -1,0 +1,132 @@
+{
+  "docfx_version": "2.82.0+313077c44426d596596696a799f0d672bf347920",
+  "source_base_path": "C:/Users/glimo/Documents/GitHub/Stolowka-Studencka/docs",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/StolowkaStudencka.BlednyNumerZamowieniaException.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/StolowkaStudencka.BlednyNumerZamowieniaException.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "StolowkaStudencka.BlednyNumerZamowieniaException",
+      "Summary": "<p sourcefile=\"api/StolowkaStudencka.BlednyNumerZamowieniaException.yml\" sourcestartlinenumber=\"1\">Wyjątek zgłaszany, gdy numer przedstawiony przy wydaniu nie zgadza się z numerem zamówienia.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/StolowkaStudencka.Menu.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/StolowkaStudencka.Menu.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "StolowkaStudencka.Menu",
+      "Summary": "<p sourcefile=\"api/StolowkaStudencka.Menu.yml\" sourcestartlinenumber=\"1\">Zarządza elementami menu stołówki, obliczaniem ceny zamówień i potwierdzaniem zamówień.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/StolowkaStudencka.MenuItem.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/StolowkaStudencka.MenuItem.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "StolowkaStudencka.MenuItem",
+      "Summary": "<p sourcefile=\"api/StolowkaStudencka.MenuItem.yml\" sourcestartlinenumber=\"1\">Reprezentacja pojedynczego dania dostępnego w menu stołówki.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/StolowkaStudencka.NiedozwolonaOperacjaException.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/StolowkaStudencka.NiedozwolonaOperacjaException.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "StolowkaStudencka.NiedozwolonaOperacjaException",
+      "Summary": "<p sourcefile=\"api/StolowkaStudencka.NiedozwolonaOperacjaException.yml\" sourcestartlinenumber=\"1\">Wyjątek zgłaszany, gdy operacja nie jest dozwolona w aktualnym stanie zamówienia.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/StolowkaStudencka.Zamowienie.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/StolowkaStudencka.Zamowienie.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "StolowkaStudencka.Zamowienie",
+      "Summary": "<p sourcefile=\"api/StolowkaStudencka.Zamowienie.yml\" sourcestartlinenumber=\"1\">Zamówienie w stołówce. Pełni rolę kontekstu we wzorcu Stan: deleguje operacje\ndo aktualnego stanu, który decyduje, czy są dozwolone i jakie przejście wykonać.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/StolowkaStudencka.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/StolowkaStudencka.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "StolowkaStudencka",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}

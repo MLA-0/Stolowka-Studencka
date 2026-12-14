@@ -1,0 +1,22 @@
+### YamlMime:TableOfContent
+items:
+- uid: StolowkaStudencka
+  name: StolowkaStudencka
+  type: Namespace
+  items:
+  - uid: StolowkaStudencka.BlednyNumerZamowieniaException
+    name: BlednyNumerZamowieniaException
+    type: Class
+  - uid: StolowkaStudencka.Menu
+    name: Menu
+    type: Class
+  - uid: StolowkaStudencka.MenuItem
+    name: MenuItem
+    type: Class
+  - uid: StolowkaStudencka.NiedozwolonaOperacjaException
+    name: NiedozwolonaOperacjaException
+    type: Class
+  - uid: StolowkaStudencka.Zamowienie
+    name: Zamowienie
+    type: Class
+memberLayout: SamePage
