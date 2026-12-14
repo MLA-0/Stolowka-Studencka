@@ -1,4 +1,4 @@
-namespace StolowkaStudencka;
+﻿namespace StolowkaStudencka;
 
 /// <summary>
 /// Reprezentacja pojedynczego dania dostępnego w menu stołówki.
