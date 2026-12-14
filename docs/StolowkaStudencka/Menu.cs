@@ -4,11 +4,19 @@ public sealed record MenuItem(string Name, decimal Price, bool IsAvailable = tru
 
 public sealed class Menu
 {
-    public void AddItem(MenuItem item) { }
+    private readonly Dictionary<string, MenuItem> _items = new();
 
-    public decimal CalculateOrderTotal(IEnumerable<string> selectedItems) => 0m;
+    public void AddItem(MenuItem item) => _items[item.Name] = item;
+
+    public decimal CalculateOrderTotal(IEnumerable<string> selectedItems) =>
+        selectedItems.Sum(name => _items[name].Price);
 
     public (Zamowienie Order, decimal Total) ConfirmOrder(
         string orderNumber,
-        IEnumerable<string> selectedItems) => (new Zamowienie(orderNumber), 0m);
+        IEnumerable<string> selectedItems)
+    {
+        decimal total = CalculateOrderTotal(selectedItems);
+        var order = new Zamowienie(orderNumber);
+        return (order, total);
+    }
 }
