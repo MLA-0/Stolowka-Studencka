@@ -1,0 +1,57 @@
+### YamlMime:ManagedReference
+items:
+- uid: StolowkaStudencka
+  commentId: N:StolowkaStudencka
+  id: StolowkaStudencka
+  children:
+  - StolowkaStudencka.BlednyNumerZamowieniaException
+  - StolowkaStudencka.Menu
+  - StolowkaStudencka.MenuItem
+  - StolowkaStudencka.NiedozwolonaOperacjaException
+  - StolowkaStudencka.Zamowienie
+  langs:
+  - csharp
+  - vb
+  name: StolowkaStudencka
+  nameWithType: StolowkaStudencka
+  fullName: StolowkaStudencka
+  type: Namespace
+  assemblies:
+  - StolowkaStudencka
+references:
+- uid: StolowkaStudencka.MenuItem
+  commentId: T:StolowkaStudencka.MenuItem
+  parent: StolowkaStudencka
+  href: StolowkaStudencka.MenuItem.html
+  name: MenuItem
+  nameWithType: MenuItem
+  fullName: StolowkaStudencka.MenuItem
+- uid: StolowkaStudencka.Menu
+  commentId: T:StolowkaStudencka.Menu
+  href: StolowkaStudencka.Menu.html
+  name: Menu
+  nameWithType: Menu
+  fullName: StolowkaStudencka.Menu
+- uid: StolowkaStudencka.BlednyNumerZamowieniaException
+  commentId: T:StolowkaStudencka.BlednyNumerZamowieniaException
+  href: StolowkaStudencka.BlednyNumerZamowieniaException.html
+  name: BlednyNumerZamowieniaException
+  nameWithType: BlednyNumerZamowieniaException
+  fullName: StolowkaStudencka.BlednyNumerZamowieniaException
+- uid: StolowkaStudencka.NiedozwolonaOperacjaException
+  commentId: T:StolowkaStudencka.NiedozwolonaOperacjaException
+  href: StolowkaStudencka.NiedozwolonaOperacjaException.html
+  name: NiedozwolonaOperacjaException
+  nameWithType: NiedozwolonaOperacjaException
+  fullName: StolowkaStudencka.NiedozwolonaOperacjaException
+- uid: StolowkaStudencka.Zamowienie
+  commentId: T:StolowkaStudencka.Zamowienie
+  href: StolowkaStudencka.Zamowienie.html
+  name: Zamowienie
+  nameWithType: Zamowienie
+  fullName: StolowkaStudencka.Zamowienie
+- uid: StolowkaStudencka
+  commentId: N:StolowkaStudencka
+  name: StolowkaStudencka
+  nameWithType: StolowkaStudencka
+  fullName: StolowkaStudencka

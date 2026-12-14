@@ -1,0 +1,23 @@
+{
+  "metadata": [
+    {
+      "src": [
+        {
+          "src": "StolowkaStudencka",
+          "files": [ "StolowkaStudencka.csproj" ]
+        }
+      ],
+      "dest": "api"
+    }
+  ],
+  "build": {
+    "content": [
+      { "files": [ "api/**.yml", "api/index.md" ] },
+      { "files": [ "index.md", "toc.yml" ] }
+    ],
+    "output": "dokumentacja",
+    "globalMetadata": {
+      "_appTitle": "Stołówka Studencka"
+    }
+  }
+}
